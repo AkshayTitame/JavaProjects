@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Collection Concept/Collection" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Collection Concept/List" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Collection Concept/Map" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Collection Concept/Set" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Exception Handling Concept/Exception Handling" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Java Advance/File Handling" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Java Advance/File Handling/File Handling/Serialization and Deserilization" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Java Advance/Garbage Collector" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Java Advance/Java 8 Stream" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Java Advance/Multithreding" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Java Basic/Arrays" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Java Basic/String Handling/String" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Java Basic/String Handling/String Buffer" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/Java Basic/String Handling/String Builder" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/Clone" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Blank Final Field" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Copy Constuctor" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Deep Copy" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Factory method Singleton class" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Is Relation (Inheritace)" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Non Static Block or Instance Block or Instance Initializer" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Pass By Value" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Shallow Copy" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Super Keyword" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/OOP Practice" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/OOP Practice/com.method_overloading" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Constructor" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Compiler Time Constant" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Static Block" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Program/src/Program/OOP &amp; Interface Concept/OOP/Has-A Relation" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
